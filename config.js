@@ -21,7 +21,7 @@ const CONFIG = {
   timezone: 'America/New_York', // Must match TIMEZONE in Code.gs
   use12Hour: true,              // true -> 3:00 - 3:10 PM;  false -> 15:00-15:10
   daysAhead: 21,                // How far ahead recurring slots are opened
-  lastDate: '2026-12-04',       // Last day of the semester. No recurring slots are generated
+  lastDate: '2026-12-07',       // Last day of the semester. No recurring slots are generated
                                 // after this date, whatever daysAhead says. Set to '' to lift
                                 // the limit. One-off entries in extraDates are not affected.
   minLeadMinutes: 60,           // Booking closes this many minutes before a slot (0 = no cutoff)
